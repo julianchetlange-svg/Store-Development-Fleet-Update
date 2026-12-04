@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-02T06:39:14-06:00",
+  "lastChecked": "2026-12-04T06:42:56-06:00",
   "sources": [
     {
       "repo": "julianchetlange-svg/PM-Compliance-Dashboard",
@@ -13,7 +13,7 @@
       "page": "https://julianchetlange-svg.github.io/Fleet-Registration-and-Inspection/",
       "item": "Fleet Compliance — PM, Registration & Inspection",
       "bucket": 1,
-      "lastCommit": "c40f3d458e24724a06e37922d90a68e914237ed4"
+      "lastCommit": "5dff21f6c7cb0c7e582e985b7977df0212a05007"
     },
     {
       "repo": "julianchetlange-svg/Facilities-WO-Follow-Up-Report",
@@ -34,35 +34,35 @@
       "page": "https://julianchetlange-svg.github.io/Agent-Health-Dashboard/",
       "item": "Agent Health",
       "bucket": 1,
-      "lastCommit": "b9e0c59d282ee5c4fb27baeb61ef35861e9d0657"
+      "lastCommit": "b34272c2b46203a528fe4c930c505c37efa65333"
     },
     {
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
       "page": "https://julianchetlange-svg.github.io/Daily-DVIR-Analysis/",
       "item": "Daily DVIR Analysis",
       "bucket": 1,
-      "lastCommit": "ed8408dc4f7b28567148e65f71f70bee31a40a28"
+      "lastCommit": "ea5576acc007515acbfc4fb6329a47f5bb100baf"
     },
     {
       "repo": "julianchetlange-svg/Fleet-Out-of-Service-Tracking",
       "page": "https://julianchetlange-svg.github.io/Fleet-Out-of-Service-Tracking/",
       "item": "Fleet Out of Service (over 3 days)",
       "bucket": 1,
-      "lastCommit": "a87d20b14ef767f1ddb65b25fd2a4904eb7e0adf"
+      "lastCommit": "a79782bfcddcfde04a6da9c922bf1cde088ecbbc"
     },
     {
       "repo": "julianchetlange-svg/Current-Fleet-Assets",
       "page": "https://julianchetlange-svg.github.io/Current-Fleet-Assets/",
       "item": "Current Fleet Assets",
       "bucket": 1,
-      "lastCommit": "9eb81e0a351baee6acfe2e34ee5dc3fa613b0e1f"
+      "lastCommit": "8bb3231d97b65a0b4fd69fc66bc652cf9b55f65c"
     },
     {
       "repo": "julianchetlange-svg/Project-Summary-Progress",
       "page": "https://julianchetlange-svg.github.io/Project-Summary-Progress/",
       "item": "Project Summary & Progress — 2026 Program",
       "bucket": 1,
-      "lastCommit": "e8c8738968e0d22d06387b6f3c97367ce8792434"
+      "lastCommit": "71f63f7e3759e9e86aa089b92bf8181c88484f5f"
     },
     {
       "repo": "julianchetlange-svg/Fleet-Utilization-TWRE",
@@ -76,7 +76,7 @@
       "page": "https://julianchetlange-svg.github.io/Forklift-Utilization-Report/",
       "item": "Forklift Utilization — Store & Distribution",
       "bucket": 2,
-      "lastCommit": "c9b01940e053e37c0e6b2a7cd0393b657e1bf721"
+      "lastCommit": "eb633c804dbd5889b1ea6da5c4c56afa448365db"
     },
     {
       "repo": "julianchetlange-svg/Distribution-Forklift-Utilization-",
@@ -111,7 +111,7 @@
       "page": "https://julianchetlange-svg.github.io/MTD-Fuel-Trends/",
       "item": "Fuel Forecast & Trends",
       "bucket": 2,
-      "lastCommit": "1360968e6b71db14f69fea53799178f0440744e1"
+      "lastCommit": "480d66a08bb7810229e09e967974e4870a639703"
     },
     {
       "repo": "julianchetlange-svg/Store-Pickup-Reallocation",
@@ -139,7 +139,7 @@
       "page": "https://julianchetlange-svg.github.io/Flat-Rate-Charges/",
       "item": "2027 Flat Rate",
       "bucket": 2,
-      "lastCommit": "12b2225280cc42eb3a927c8521e18e015d756003"
+      "lastCommit": "666e619e1613085dff90658275daa254a733c786"
     },
     {
       "repo": "julianchetlange-svg/Facility-Spend-Dashboard",
@@ -160,7 +160,7 @@
       "page": "https://jeff-sasquatch.github.io/Canyon-Lake-Schedule/",
       "item": "Store 122 — Canyon Lake (New Store)",
       "bucket": 3,
-      "lastCommit": "f6f4e3ae08830aec8e0ef098a7e2428d47b352bc"
+      "lastCommit": "e154bb5693a45702129133b27e08103af9bf01e9"
     },
     {
       "repo": "julianchetlange-svg/index",
@@ -174,7 +174,7 @@
       "page": "https://julianchetlange-svg.github.io/Fleet-Lifecycle-Budget/",
       "item": "Fleet Lifecycle & Budget Forecasting Tool",
       "bucket": 2,
-      "lastCommit": "3c710e0b3f6021d385bd56d704d7737b4a2162c2"
+      "lastCommit": "db1ad8da036f83e799394498b2d2ca3c171fff5d"
     }
   ]
 }
