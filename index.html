@@ -229,7 +229,7 @@ const REPORTS = [
       { bucket:2, metric:"Truck utilization (fleet average)", current:"27.0%", detail:"Target ≥40% · 0 of 94 stores on target, 8 watch · 10 non-pickup assets under 10% (removal candidates) · Jan–Nov (November final)" },
       { bucket:2, metric:"Forklift utilization (hours per day)", current:"Stores 3.316 · DCs 3.56", detail:"413 store + 51 DC units · 25 removed to date ($308,590/yr) · Round 2: $293,576/yr identified (22 recs) · DC: $85,671/yr recommended (8 removals at 3 DCs; was 5 / $54,946) · store and DC hours both through 11/30 (DC refreshed 12/4) · New 12/3: matching Round 2 removals to the 2027 replacement plan avoids $512K of $1.097M forklift purchases · Flag: the 12/3 store upload's headline cards revert to older figures (412 units, 3.322 hrs/day, 26 removed / $323,742, Round 2 21 recs / $281,483) while its trend still shows the November close — November close figures kept here pending review" },
       { bucket:2, metric:"Fleet all-in cost per mile", current:"$2.77", detail:"Last 3 months $2.86 · delivery fleet $2.18 · forklift $17.10/hr · TMFL $54.97/hr · Jan–Oct total $32.09M (actual book depreciation)" },
-      { bucket:1, metric:"Agent health", current:"12 of 12 healthy", detail:"0 late · 0 failed — the 3 agents late on 12/7 (BMS Alert Report, DVIR master report, Report hub date updater) have all recovered · ~106 hrs labor saved (211 runs) · as of 12/8 12:13 PM" },
+      { bucket:1, metric:"Agent health", current:"12 of 12 healthy", detail:"0 late · 0 failed — all 12 agents healthy for a second straight check · ~108 hrs labor saved (215 runs) · as of 12/9 6:13 AM" },
       { bucket:2, metric:"2026 fuel (full-year estimate)", current:"$9.47M", detail:"vs $7.20M budget (+$2.26M) · November MTD (Nov 2–29, partial month) $5.09/gal · November projected $841K vs $654K budget · 2027 forecast $8.77M · report of 11/30" },
       { bucket:1, metric:"DVIR inspection completion", current:"Forklifts 86.5% · Vehicles 60.6% · Trailers 47.1%", detail:"Monday 12/7 inspections (weekday) · 62 defects on 51 assets → 15 new WOs, 24 to review, 17 already covered" },
       { bucket:1, metric:"Fleet out of service (over 3 days)", current:"4 assets", detail:"Up from 3 — 382014 forklift at 025 NW San Antonio now on the report at 25 days (longest) · 754033 Burnet 19 days · 601025 Tomball and 755010 Brenham 8 days in the source · as of 12/9" },
@@ -399,10 +399,10 @@ const REPORTS = [
       { bucket:1, section:"Agents", title:"Agent Health", status:"Live",
         notes:[
           "Monitors 12 agents — checked at 6 AM, 10:30 AM and 12 PM Central · added 11/25: Store Development & Fleet Update (this page)",
-          "As of Tue 12/8 12:13 PM CT: 12 of 12 healthy · 0 late · 0 failed (was 9 healthy, 3 late on 12/7) — BMS Alert Report, DVIR master report and Report hub date updater all recovered",
-          "Estimated labor saved: 106 hours (211 runs × 30 minutes; was 100 hours / 200 runs)"
+          "As of Wed 12/9 6:13 AM CT: 12 of 12 healthy · 0 late · 0 failed (unchanged from 12/8 12:13 PM; the 3 agents late on 12/7 — BMS Alert Report, DVIR master report, Report hub date updater — remain recovered)",
+          "Estimated labor saved: 108 hours (215 runs × 30 minutes; was 106 hours / 211 runs)"
         ],
-        links:[{ label:"Agent Health Dashboard", url:"https://julianchetlange-svg.github.io/Agent-Health-Dashboard/", asOf:"status as of 12/08/2026 12:13 PM CT" }] },
+        links:[{ label:"Agent Health Dashboard", url:"https://julianchetlange-svg.github.io/Agent-Health-Dashboard/", asOf:"status as of 12/09/2026 6:13 AM CT" }] },
       { bucket:1, section:"Agents", title:"Upcoming Agents", status:"Upcoming",
         notes:["Forklift Utilization — Claude — can possibly move to weekly",
                "Fleet Lifecycle & Budgeting — Claude — Monthly",
