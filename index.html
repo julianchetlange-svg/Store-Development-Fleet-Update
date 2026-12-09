@@ -221,7 +221,7 @@ const REPORTS = [
 
     health:[
       { bucket:1, metric:"PM compliance (overdue)", current:"2.61%", detail:"38 of 1,454 assets as of 12/07 (39 / 2.68% on 11/30) · source history corrected 12/07 — the earlier flat 26 weeks were stale · all have open WOs · no critical (>90 days); longest 49 days" },
-      { bucket:1, metric:"Registration & inspection", current:"5.8% · 8 overdue", detail:"43 of 737 assets due in 30 days or less as of 12/2 (up from 9 / 1.2% on 11/25 — the 12/31 inspection expirations are now inside the 30-day window) · 8 overdue: 1 registration, 7 inspections (the inspections that expired 11/30 not yet renewed in the source; was 2 overdue on 11/25)" },
+      { bucket:1, metric:"Registration & inspection", current:"4.1% · 3 overdue", detail:"30 of 736 assets due in 30 days or less as of 12/9 (down from 43 / 5.8% on 12/2 — mostly 12/31 inspection expirations) · 3 overdue: 1 registration (950010 at 950 Rio Truss, expired 8/31 — 100 days), 2 inspections (expired 11/30 — 5 of the 7 have been renewed; was 8 overdue on 12/2)" },
       { bucket:1, metric:"Fleet — average work order age", current:"14.6 days", detail:"90-day change: ▲ 3.2 days (+28%) from 11.4 on 9/16 · prior week 15.0 (first drop after three weekly rises) · as of 12/07 (rental and Capital Printing WOs excluded by the source since 11/23)" },
       { bucket:1, metric:"Facility — average work order age", current:"14.6 days", detail:"90-day change: ▼ 10.5 days (−42%) from 25.1 on 9/16 · prior week 20.9 · lowest in the 90-day window · as of 12/07" },
       { bucket:3, metric:"Fleet expenses YTD (through September)", current:"$12.015M", detail:"Down $1.28M vs 2025 · maintenance categories all at or below 2025 · fuel +$1.27M (+20.3%) · tires +11.9%" },
@@ -277,12 +277,12 @@ const REPORTS = [
           "PM: source history corrected 12/07 with fresh pipeline data — the earlier flat 26-overdue weeks were stale; corrected counts are 42 on 11/23 and 39 on 11/30",
           "PM: all 38 overdue assets have an open work order · no critical assets (>90 days) — 699008 at 450 Millworks has cleared · longest 49 days overdue, average 15 days",
           "Registration & Inspection — agent automated",
-          "Reg & Insp (12/2): 43 of 737 assets need attention (due in 30 days or less) — 5.8%, up from 9 (1.2%) on 11/25; most are 12/31 inspection expirations that have now entered the 30-day window (40 inspections, 3 registrations)",
-          "Reg & Insp: 8 assets overdue (1 registration, 7 inspections) — up from 2 on 11/25; the 7 inspections expired 11/30 and were not yet renewed in the 12/2 Fexa report · 1 data gap (missing registration expiration)"
+          "Reg & Insp (12/9): 30 of 736 assets need attention (due in 30 days or less) — 4.1%, down from 43 (5.8%) on 12/2; most are 12/31 inspection expirations (28 inspections, 2 registrations)",
+          "Reg & Insp: 3 assets overdue (1 registration, 2 inspections) — down from 8 on 12/2; 5 of the 7 inspections that expired 11/30 have been renewed, 2 still open (482027 at 075 El Paso, 756001 at 007 Brownwood) · the overdue registration is 950010 at 950 Rio Truss, expired 8/31 (100 days) and also overdue on 12/2 · 1 data gap (missing registration expiration)"
         ],
         links:[
           { label:"PM Compliance Dashboard", url:"https://julianchetlange-svg.github.io/PM-Compliance-Dashboard/", asOf:"data as of 12/07/2026" },
-          { label:"Registration & Inspection Dashboard", url:"https://julianchetlange-svg.github.io/Fleet-Registration-and-Inspection/", asOf:"data as of 12/02/2026" }
+          { label:"Registration & Inspection Dashboard", url:"https://julianchetlange-svg.github.io/Fleet-Registration-and-Inspection/", asOf:"data as of 12/09/2026" }
         ] },
       { bucket:1, section:"Fleet Data Analytics", title:"Average Work Order Age — Facility & Fleet", status:"Live",
         notes:[
