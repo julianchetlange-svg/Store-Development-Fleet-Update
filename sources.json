@@ -1,12 +1,12 @@
 {
-  "lastChecked": "2026-12-14T09:33:00-06:00",
+  "lastChecked": "2026-12-16T06:36:00-06:00",
   "sources": [
     {
       "repo": "julianchetlange-svg/PM-Compliance-Dashboard",
       "page": "https://julianchetlange-svg.github.io/PM-Compliance-Dashboard/",
       "item": "Fleet Compliance — PM, Registration & Inspection",
       "bucket": 1,
-      "lastCommit": "99000c440cf0332af0630b0c89f6c666f7e4a1eb"
+      "lastCommit": "6c3a076cd3021e77970d0996a24e6b42e15490ec"
     },
     {
       "repo": "julianchetlange-svg/Fleet-Registration-and-Inspection",
@@ -20,42 +20,42 @@
       "page": "https://julianchetlange-svg.github.io/Facilities-WO-Follow-Up-Report/",
       "item": "Average Work Order Age — Facility & Fleet",
       "bucket": 1,
-      "lastCommit": "61ab532d9171c6890b4dad4ea9d8504be407883d"
+      "lastCommit": "be0f737761976af27a585fe8e2f6f939b4726d7a"
     },
     {
       "repo": "julianchetlange-svg/Fleet-WO-Follow-Up",
       "page": "https://julianchetlange-svg.github.io/Fleet-WO-Follow-Up/",
       "item": "Average Work Order Age — Facility & Fleet",
       "bucket": 1,
-      "lastCommit": "127e9c8529e3c128764fe6799f6a5fb4f26686bf"
+      "lastCommit": "5fc78aa42e27859191d11b0da3a28a73a214c709"
     },
     {
       "repo": "julianchetlange-svg/Agent-Health-Dashboard",
       "page": "https://julianchetlange-svg.github.io/Agent-Health-Dashboard/",
       "item": "Agent Health",
       "bucket": 1,
-      "lastCommit": "c3dfd5f930481260b5b1537155e83f2a602de7be"
+      "lastCommit": "ee29244bf76b2c6a57314dcee4a4404687281cee"
     },
     {
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
       "page": "https://julianchetlange-svg.github.io/Daily-DVIR-Analysis/",
       "item": "Daily DVIR Analysis",
       "bucket": 1,
-      "lastCommit": "30b4e4f56fe4461d89af07936406f20589dd19a9"
+      "lastCommit": "4e6f8d11c675c21a816755736bd78c4f11fcdd0b"
     },
     {
       "repo": "julianchetlange-svg/Fleet-Out-of-Service-Tracking",
       "page": "https://julianchetlange-svg.github.io/Fleet-Out-of-Service-Tracking/",
       "item": "Fleet Out of Service (over 3 days)",
       "bucket": 1,
-      "lastCommit": "9aac42e9c7571ef7079eeb8419c55773092de6f6"
+      "lastCommit": "0d645563d0e66ac2de2d684d21be7dc1abf7a980"
     },
     {
       "repo": "julianchetlange-svg/Current-Fleet-Assets",
       "page": "https://julianchetlange-svg.github.io/Current-Fleet-Assets/",
       "item": "Current Fleet Assets",
       "bucket": 1,
-      "lastCommit": "4a1b62e6ea324aaa7d7a52f5489b537b6488c3a0"
+      "lastCommit": "c83b9ded2dad7bc3c9c9f0ec6ab6bfa20cfe1580"
     },
     {
       "repo": "julianchetlange-svg/Project-Summary-Progress",
@@ -104,7 +104,7 @@
       "page": "https://julianchetlange-svg.github.io/CAPEX-Budget-Planning/",
       "item": "2027 CAPEX Budget Planning",
       "bucket": 2,
-      "lastCommit": "d66d106fecaa9a5bd52cc671f54f381a0391cbbd"
+      "lastCommit": "9ccc7188720e09895efaf1d9339761e7506b73fb"
     },
     {
       "repo": "julianchetlange-svg/MTD-Fuel-Trends",
