@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-16T06:36:00-06:00",
+  "lastChecked": "2026-12-18T06:39:00-06:00",
   "sources": [
     {
       "repo": "julianchetlange-svg/PM-Compliance-Dashboard",
@@ -13,7 +13,7 @@
       "page": "https://julianchetlange-svg.github.io/Fleet-Registration-and-Inspection/",
       "item": "Fleet Compliance — PM, Registration & Inspection",
       "bucket": 1,
-      "lastCommit": "e4e526821fa557e44a0a3df0d7aaf58abede5728"
+      "lastCommit": "a9d697d45a3a2aafb6b097cffc1d0dd97c4b246a"
     },
     {
       "repo": "julianchetlange-svg/Facilities-WO-Follow-Up-Report",
@@ -34,35 +34,35 @@
       "page": "https://julianchetlange-svg.github.io/Agent-Health-Dashboard/",
       "item": "Agent Health",
       "bucket": 1,
-      "lastCommit": "ee29244bf76b2c6a57314dcee4a4404687281cee"
+      "lastCommit": "6dcad9243e2360647732d92e80e2ef1c4b88053e"
     },
     {
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
       "page": "https://julianchetlange-svg.github.io/Daily-DVIR-Analysis/",
       "item": "Daily DVIR Analysis",
       "bucket": 1,
-      "lastCommit": "4e6f8d11c675c21a816755736bd78c4f11fcdd0b"
+      "lastCommit": "133b9a12c536b4c6f69c057b9d315518c7316ced"
     },
     {
       "repo": "julianchetlange-svg/Fleet-Out-of-Service-Tracking",
       "page": "https://julianchetlange-svg.github.io/Fleet-Out-of-Service-Tracking/",
       "item": "Fleet Out of Service (over 3 days)",
       "bucket": 1,
-      "lastCommit": "0d645563d0e66ac2de2d684d21be7dc1abf7a980"
+      "lastCommit": "d858fdbea4428365800f4a504ba85638f69a6270"
     },
     {
       "repo": "julianchetlange-svg/Current-Fleet-Assets",
       "page": "https://julianchetlange-svg.github.io/Current-Fleet-Assets/",
       "item": "Current Fleet Assets",
       "bucket": 1,
-      "lastCommit": "c83b9ded2dad7bc3c9c9f0ec6ab6bfa20cfe1580"
+      "lastCommit": "061c282f6a9f3ef19af818659dcb70ebb7f7a6a8"
     },
     {
       "repo": "julianchetlange-svg/Project-Summary-Progress",
       "page": "https://julianchetlange-svg.github.io/Project-Summary-Progress/",
       "item": "Project Summary & Progress — 2026 Program",
       "bucket": 1,
-      "lastCommit": "fde405ec909e98fba4b34bb0dc4585322c683e50"
+      "lastCommit": "91053fb1af2bfd0c9b880ce28fb3183bd6200ae8"
     },
     {
       "repo": "julianchetlange-svg/Fleet-Utilization-TWRE",
@@ -90,7 +90,7 @@
       "page": "https://julianchetlange-svg.github.io/Fleet-CMP-HOUR-Analysis/",
       "item": "Fleet Cost per Mile / Hour (Actual)",
       "bucket": 2,
-      "lastCommit": "addd8c3eab61258b54ad5caf5653cd1e62680b50"
+      "lastCommit": "61bfb2e53c1ff83092aac8b8dbb89f2e105fb94c"
     },
     {
       "repo": "julianchetlange-svg/2027-Fleet-Forecast",
@@ -111,7 +111,7 @@
       "page": "https://julianchetlange-svg.github.io/MTD-Fuel-Trends/",
       "item": "Fuel Forecast & Trends",
       "bucket": 2,
-      "lastCommit": "bada8b9ff6c0cd286107fef43b8e644b106b027a"
+      "lastCommit": "92ac6aeb8ee88df1e015fc010be4251f43cef73f"
     },
     {
       "repo": "julianchetlange-svg/Store-Pickup-Reallocation",
@@ -144,23 +144,23 @@
     {
       "repo": "julianchetlange-svg/Facility-Spend-Dashboard",
       "page": "https://julianchetlange-svg.github.io/Facility-Spend-Dashboard/",
-      "item": "Facility Spend — YTD October 2026",
+      "item": "Facility Spend — YTD November 2026",
       "bucket": 3,
-      "lastCommit": "563b9af51fddfe825463c3b843a83e222a0b1ff4"
+      "lastCommit": "e9f83d0911e0e2c270e7ce15473451060a602383"
     },
     {
       "repo": "julianchetlange-svg/Fleet-Spend-Report-YOY",
       "page": "https://julianchetlange-svg.github.io/Fleet-Spend-Report-YOY/",
-      "item": "Fleet Spend — YTD September 2026 (YOY)",
+      "item": "Fleet Spend — YTD October 2026 (YOY)",
       "bucket": 3,
-      "lastCommit": "3e17c5e6b2108647a135d16afdef460f1a40ad91"
+      "lastCommit": "e97823eb4c3ce0292569f65a275762da85dec9fa"
     },
     {
       "repo": "jeff-sasquatch/Canyon-Lake-Schedule",
       "page": "https://jeff-sasquatch.github.io/Canyon-Lake-Schedule/",
       "item": "Store 122 — Canyon Lake (New Store)",
       "bucket": 3,
-      "lastCommit": "e54e4b83ab65eba49cf213c8ed51aa0f2197353e"
+      "lastCommit": "643ec5913fe1d7000c747cfeede551d5a1ab3615"
     },
     {
       "repo": "julianchetlange-svg/index",
