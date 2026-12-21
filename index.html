@@ -220,7 +220,7 @@ const REPORTS = [
     ],
 
     health:[
-      { bucket:1, metric:"PM compliance (overdue)", current:"2.13%", detail:"31 of 1,455 assets as of 12/14 (38 / 2.61% on 12/07) · third straight weekly drop since 42 on 11/23 · all have open WOs · no critical (>90 days); longest 42 days" },
+      { bucket:1, metric:"PM compliance (overdue)", current:"1.7%", detail:"24 of 1,452 assets as of 12/21 (31 / 2.13% on 12/14) · fourth straight weekly drop since 42 on 11/23 · first week under 2% since 11/16 · all have open WOs · 1 critical (>90 days): trailer 211002 at 735 Fleet, 113 days — not on the 12/14 list" },
       { bucket:1, metric:"Registration & inspection", current:"3.4% · 2 overdue", detail:"25 of 736 assets due in 30 days or less as of 12/16 (down from 30 / 4.1% on 12/9 — mostly 12/31 inspection expirations; 23 inspections, 2 registrations, incl. the overdue) · 2 overdue: 1 registration (950010 at 950 Rio Truss, expired 8/31 — still open), 1 inspection (482027 at 075 El Paso, expired 11/30) · 756001 Brownwood inspection renewed (was 3 overdue on 12/9)" },
       { bucket:1, metric:"Fleet — average work order age", current:"12.9 days", detail:"90-day change: ▲ 1.5 days (+13%) from 11.4 on 9/16 · prior week 14.6 (second straight weekly drop) · as of 12/14, corrected 12/15 by the source (rental and Capital Printing WOs excluded by the source since 11/23)" },
       { bucket:1, metric:"Facility — average work order age", current:"16.3 days", detail:"90-day change: ▼ 8.8 days (−35%) from 25.1 on 9/16 · up 1.7 from prior week 14.6 (lowest in the 90-day window) · as of 12/14" },
@@ -269,16 +269,16 @@ const REPORTS = [
       /* ---------- Bucket 1: Run & Improve ---------- */
       { bucket:1, section:"Fleet Data Analytics", title:"Fleet Compliance — PM, Registration & Inspection", status:"Live",
         notes:[
-          "PM Compliance — agent automated; running great, still hovering around 2–3%; 2.13% on 12/14, above 2% since 11/23",
-          "PM (12/14): 31 of 1,455 assets overdue (2.13%) — down from 38 (2.61%) on 12/07; third straight weekly drop since 42 on 11/23 · down from 73 (4.79%) on 05/19",
+          "PM Compliance — agent automated; running great, still hovering around 2–3%; 1.7% on 12/21, back under 2% for the first time since 11/16",
+          "PM (12/21): 24 of 1,452 assets overdue (1.7%) — down from 31 (2.13%) on 12/14; fourth straight weekly drop since 42 on 11/23 · down from 73 (4.79%) on 05/19 · by class: trucks 11 (2.8%), TMFLs 6 (2.7%), trailers 5 (2.2%), forklifts 2 (0.4%)",
           "PM: source history corrected 12/07 with fresh pipeline data — the earlier flat 26-overdue weeks were stale; corrected counts are 42 on 11/23 and 39 on 11/30",
-          "PM: all 31 overdue assets have an open work order · no critical assets (>90 days) · longest 42 days overdue (210004 open air trailer, 735 Fleet), average 16 days",
+          "PM: all 24 overdue assets have an open work order · 1 critical (>90 days): Millwork trailer 211002 at 735 Fleet, 113 days overdue (last PM 4/2, WO 810373) — new to the list this week, not on the 12/14 report · next longest 210004 open air trailer, 735 Fleet, 49 days · average 22 days (was 16) · 382014 (025 NW San Antonio, 23 days) is also on Fleet Out of Service — its PM is approved for 12/22",
           "Registration & Inspection — agent automated",
           "Reg & Insp (12/16): 25 of 736 assets need attention (due in 30 days or less) — 3.4%, down from 30 (4.1%) on 12/9 and 43 (5.8%) on 12/2; most are 12/31 inspection expirations (23 inspections, 2 registrations) · 18 trucks, 7 trailers",
           "Reg & Insp: 2 assets overdue (1 registration, 1 inspection) — down from 3 on 12/9; 756001 at 007 Brownwood was renewed, 482027 at 075 El Paso (inspection expired 11/30) still open · the overdue registration is 950010 at 950 Rio Truss, expired 8/31 and overdue on every report since 12/2 · 1 data gap (missing plate # and registration expiration)"
         ],
         links:[
-          { label:"PM Compliance Dashboard", url:"https://julianchetlange-svg.github.io/PM-Compliance-Dashboard/", asOf:"data as of 12/14/2026" },
+          { label:"PM Compliance Dashboard", url:"https://julianchetlange-svg.github.io/PM-Compliance-Dashboard/", asOf:"data as of 12/21/2026" },
           { label:"Registration & Inspection Dashboard", url:"https://julianchetlange-svg.github.io/Fleet-Registration-and-Inspection/", asOf:"data as of 12/16/2026" }
         ] },
       { bucket:1, section:"Fleet Data Analytics", title:"Average Work Order Age — Facility & Fleet", status:"Live",
