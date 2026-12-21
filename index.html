@@ -229,7 +229,7 @@ const REPORTS = [
       { bucket:2, metric:"Truck utilization (fleet average)", current:"27.0%", detail:"Target ≥40% · 0 of 94 stores on target, 8 watch · 10 non-pickup assets under 10% (removal candidates) · Saturdays Jun–Nov (new tab 12/18): 356 of 418 trucks (85%) ran at least one Saturday, 62 never · 23% of the fleet out on a typical Saturday · 93 of 94 stores run Saturdays · Jan–Nov (November final)" },
       { bucket:2, metric:"Forklift utilization (hours per day)", current:"Stores 3.316 · DCs 3.56", detail:"413 store + 51 DC units · 25 removed to date ($308,590/yr) · Round 2: $293,576/yr identified (22 recs) · DC: $85,671/yr recommended (8 removals at 3 DCs; was 5 / $54,946) · store and DC hours both through 11/30 (DC refreshed 12/4) · New 12/3: matching Round 2 removals to the 2027 replacement plan avoids $512K of $1.097M forklift purchases · Flag: the 12/3 store upload's headline cards revert to older figures (412 units, 3.322 hrs/day, 26 removed / $323,742, Round 2 21 recs / $281,483) while its trend still shows the November close — November close figures kept here pending review" },
       { bucket:2, metric:"Fleet all-in cost per mile", current:"$2.84", detail:"Last 3 months $2.95 · delivery fleet $2.24 · forklift $17.08/hr · TMFL $54.90/hr · Jan–Nov total $34.89M · was $2.77 Jan–Oct — not like-for-like: 730/735/900/950 now excluded, late Sep/Oct invoices added, November maintenance likely understated (late invoices)" },
-      { bucket:1, metric:"Agent health", current:"10 of 12 healthy", detail:"Report hub date updater late (last run Sat 12/19 5:03 PM) · DVIR master report shown late at the 6:08 AM check, but it ran without issue at 7:20 AM (12/19 DVIR published) — effectively 11 of 12 · 0 failed · was 11 of 12 on 12/18 · ~140 hrs labor saved (280 runs) · as of 12/21 6:08 AM" },
+      { bucket:1, metric:"Agent health", current:"11 of 12 healthy", detail:"1 late (Report hub date updater — last run Sat 12/19 5:03 PM) · 0 failed · DVIR master report cleared (ran 12/21 7:20 AM) · ~143 hrs labor saved (286 runs) · as of 12/21 12:08 PM" },
       { bucket:2, metric:"2026 fuel (full-year estimate)", current:"$9.22M", detail:"vs $7.20M budget (+$2.02M; was $9.37M) · December now projected on the actual MTD rate ($4.45/gal) — $722K vs $664K budget (+$59K) · December MTD (Dec 1–13, partial month incl. Saturdays 12/5 and 12/12) $304,875 · 2027 forecast $8.77M (unchanged) · report of 12/14" },
       { bucket:1, metric:"DVIR inspection completion", current:"Forklifts 84.4% · Vehicles 55.3% · Trailers 39.6%", detail:"Friday 12/18 inspections (latest weekday; Tue 12/15 was 87.2% / 65.9% / 47.6%) · 45 defects on 35 assets → 14 new WOs, 21 to review, 9 already covered, 1 already resolved · newest report is Saturday 12/19 (partial day — 67.9% / 28.3% / 21.9%; 31 defects on 24 assets → 10 new WOs, 15 to review), updated 12/21" },
       { bucket:1, metric:"Fleet out of service (over 3 days)", current:"4 assets", detail:"Down from 5 — 755010 flatbed at 060 Brenham closed 12/19 (WO 774398) · 601025 Tomball 20 days in the source (longest; on hold) · 382048 Ardmore 13 days · 753033 Waco 9 days · 382014 NW San Antonio 7 days in the source (was 27 before an apparent reset) · 4 locations · as of 12/21" },
@@ -404,11 +404,11 @@ const REPORTS = [
       { bucket:1, section:"Agents", title:"Agent Health", status:"Live",
         notes:[
           "Monitors 12 agents — checked at 6 AM, 10:30 AM and 12 PM Central · added 11/25: Store Development & Fleet Update (this page)",
-          "As of Mon 12/21 6:08 AM CT: 10 of 12 healthy · 2 late · 0 failed (11 of 12 on 12/18) — the DVIR master report then ran without issue at 7:20 AM, so effectively 11 of 12 until the next check",
-          "Late: Report hub date updater (last run Sat 12/19 5:03 PM) · DVIR master report flagged at 6:08 AM only because it runs after that check — it published the 12/19 DVIR at 7:20 AM",
-          "Estimated labor saved: 140 hours (280 runs × 30 minutes; was 134 hours / 267 runs)"
+          "As of Mon 12/21 12:08 PM CT: 11 of 12 healthy · 1 late · 0 failed (10 of 12 at the 6:08 AM check)",
+          "Late: Report hub date updater (last run Sat 12/19 5:03 PM) · cleared since 6:08 AM: DVIR master report (ran 7:20 AM)",
+          "Estimated labor saved: 143 hours (286 runs × 30 minutes; was 134 hours / 267 runs on 12/18)"
         ],
-        links:[{ label:"Agent Health Dashboard", url:"https://julianchetlange-svg.github.io/Agent-Health-Dashboard/", asOf:"status as of 12/21/2026 6:08 AM CT" }] },
+        links:[{ label:"Agent Health Dashboard", url:"https://julianchetlange-svg.github.io/Agent-Health-Dashboard/", asOf:"status as of 12/21/2026 12:08 PM CT" }] },
       { bucket:1, section:"Agents", title:"Upcoming Agents", status:"Upcoming",
         notes:["Forklift Utilization — Claude — can possibly move to weekly",
                "Fleet Lifecycle & Budgeting — Claude — Monthly",
