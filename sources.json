@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-18T06:39:00-06:00",
+  "lastChecked": "2026-12-21T07:31:00-06:00",
   "sources": [
     {
       "repo": "julianchetlange-svg/PM-Compliance-Dashboard",
@@ -34,28 +34,28 @@
       "page": "https://julianchetlange-svg.github.io/Agent-Health-Dashboard/",
       "item": "Agent Health",
       "bucket": 1,
-      "lastCommit": "6dcad9243e2360647732d92e80e2ef1c4b88053e"
+      "lastCommit": "cec23f0bafa8565e65b4b667ae8f3b77ef299c63"
     },
     {
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
       "page": "https://julianchetlange-svg.github.io/Daily-DVIR-Analysis/",
       "item": "Daily DVIR Analysis",
       "bucket": 1,
-      "lastCommit": "133b9a12c536b4c6f69c057b9d315518c7316ced"
+      "lastCommit": "631ba41938bc496d6bb8ab015324912de3b9d11f"
     },
     {
       "repo": "julianchetlange-svg/Fleet-Out-of-Service-Tracking",
       "page": "https://julianchetlange-svg.github.io/Fleet-Out-of-Service-Tracking/",
       "item": "Fleet Out of Service (over 3 days)",
       "bucket": 1,
-      "lastCommit": "d858fdbea4428365800f4a504ba85638f69a6270"
+      "lastCommit": "86a8fccbd6fc69268c12223d89a085c1db30cb03"
     },
     {
       "repo": "julianchetlange-svg/Current-Fleet-Assets",
       "page": "https://julianchetlange-svg.github.io/Current-Fleet-Assets/",
       "item": "Current Fleet Assets",
       "bucket": 1,
-      "lastCommit": "061c282f6a9f3ef19af818659dcb70ebb7f7a6a8"
+      "lastCommit": "9d0f23a97cc8174d03b34d68b49a89710f83b462"
     },
     {
       "repo": "julianchetlange-svg/Project-Summary-Progress",
@@ -69,7 +69,7 @@
       "page": "https://julianchetlange-svg.github.io/Fleet-Utilization-TWRE/",
       "item": "Truck Utilization",
       "bucket": 2,
-      "lastCommit": "b0f56bf72ac5e46e4653537e873bffee3b4f5f00"
+      "lastCommit": "3f4807dfca405c0f1bbeb3ec45f6a82e2d237f9e"
     },
     {
       "repo": "julianchetlange-svg/Forklift-Utilization-Report",
@@ -118,7 +118,7 @@
       "page": "https://julianchetlange-svg.github.io/Store-Pickup-Reallocation/",
       "item": "Store-to-Door Pickup Reallocation — 2027 Proposal",
       "bucket": 2,
-      "lastCommit": "429cf54eee2d5b6a89dfc2e3f7da70a8a7cc0906"
+      "lastCommit": "b509cb712a89cf70a181251478140dd93d5cb79e"
     },
     {
       "repo": "julianchetlange-svg/WEX-Fuel-Rebate",
@@ -174,7 +174,7 @@
       "page": "https://julianchetlange-svg.github.io/Fleet-Lifecycle-Budget/",
       "item": "Fleet Lifecycle & Budget Forecasting Tool",
       "bucket": 2,
-      "lastCommit": "588f568314d88775ad27527bfd717b13d99a47f4"
+      "lastCommit": "7e19220eb5cd73175b37a0a5c480ab262c197ac5"
     }
   ]
 }
