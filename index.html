@@ -222,8 +222,8 @@ const REPORTS = [
     health:[
       { bucket:1, metric:"PM compliance (overdue)", current:"1.7%", detail:"24 of 1,452 assets as of 12/21 (31 / 2.13% on 12/14) · fourth straight weekly drop since 42 on 11/23 · first week under 2% since 11/16 · all have open WOs · 1 critical (>90 days): trailer 211002 at 735 Fleet, 113 days — not on the 12/14 list" },
       { bucket:1, metric:"Registration & inspection", current:"3.4% · 2 overdue", detail:"25 of 736 assets due in 30 days or less as of 12/16 (down from 30 / 4.1% on 12/9 — mostly 12/31 inspection expirations; 23 inspections, 2 registrations, incl. the overdue) · 2 overdue: 1 registration (950010 at 950 Rio Truss, expired 8/31 — still open), 1 inspection (482027 at 075 El Paso, expired 11/30) · 756001 Brownwood inspection renewed (was 3 overdue on 12/9)" },
-      { bucket:1, metric:"Fleet — average work order age", current:"12.9 days", detail:"90-day change: ▲ 1.5 days (+13%) from 11.4 on 9/16 · prior week 14.6 (second straight weekly drop) · as of 12/14, corrected 12/15 by the source (rental and Capital Printing WOs excluded by the source since 11/23)" },
-      { bucket:1, metric:"Facility — average work order age", current:"16.3 days", detail:"90-day change: ▼ 8.8 days (−35%) from 25.1 on 9/16 · up 1.7 from prior week 14.6 (lowest in the 90-day window) · as of 12/14" },
+      { bucket:1, metric:"Fleet — average work order age", current:"13.9 days", detail:"90-day change: ▲ 1.9 days (+16%) from 12.0 on 9/22 · up 1.0 from prior week 12.9 (ends two weekly drops) · 392 open (396 prior) · 58 over 30 days (54 prior) · as of 12/21, corrected the same day by the source from a resent Fexa report (rental and Capital Printing WOs excluded by the source since 11/23)" },
+      { bucket:1, metric:"Facility — average work order age", current:"13.7 days", detail:"90-day change: ▼ 8.0 days (−37%) from 21.7 on 9/22 · down 2.6 from prior week 16.3 — lowest in the 90-day window · 168 open (128 prior) · 16 over 30 days (14 prior) · as of 12/21" },
       { bucket:3, metric:"Fleet expenses YTD (through November)", current:"$14.525M", detail:"Through November · down $1.72M vs 2025 YTD November ($16.242M) · maintenance categories all at or below 2025 · fuel +$1.87M (+24.8%), $5.42/gal vs $3.30 (+64.2%) · tires +10.9% · fleet CAPEX $4.547M vs $3.464M budget (131.3%) · prior report (through October) was $13.439M, down $1.49M" },
       { bucket:3, metric:"Facilities maintenance spend YTD (excl. CAPEX & PM)", current:"$3.447M", detail:"Down $1.005M (−22.6%) vs 2025 YTD ($4.452M) · November −15.2% vs prior year · PM $1.016M YTD (+8.3%) · through November (was $3.207M through October)" },
       { bucket:2, metric:"Truck utilization (fleet average)", current:"27.0%", detail:"Target ≥40% · 0 of 94 stores on target, 8 watch · 10 non-pickup assets under 10% (removal candidates) · Saturdays Jun–Nov (new tab 12/18): 356 of 418 trucks (85%) ran at least one Saturday, 62 never · 23% of the fleet out on a typical Saturday · 93 of 94 stores run Saturdays · Jan–Nov (November final)" },
@@ -286,21 +286,21 @@ const REPORTS = [
           "Work order follow-up in place; moved several vendors to auto dispatch",
           "Automated process with Fexa underway for follow-up emails · Agent automated",
           "Facility team continues to make improvements on work order management",
-          "Fleet (12/14): average age 12.9 days, down from 14.6 on 12/07 — second straight weekly drop · 396 open (409 prior week) · 54 over 30 days (54 prior) · 3 over 90 · oldest 116 days (109 prior) · source corrected 12/15 from a resent Fexa report",
+          "Fleet (12/21): average age 13.9 days, up from 12.9 on 12/14 after two straight weekly drops · 392 open (396 prior week) · 58 over 30 days (54 prior) · 2 over 90 (3 prior) · oldest 123 days (116 prior) · source corrected 12/21 from a resent Fexa report (fleet_management rows reassigned)",
           "Fleet scope since 11/23: the source excludes rental-category and Capital Printing WOs — weeks before 11/23 are not exactly like-for-like",
-          "Facility (12/14): average age 16.3 days, up from 14.6 on 12/07 (the lowest in the 90-day window); down from 32.6 on 05/25 · 128 open (151 prior week) · 14 over 30 days (18 prior) · 2 over 90 (1 prior) · oldest 153 days"
+          "Facility (12/21): average age 13.7 days, down from 16.3 on 12/14 — the lowest in the 90-day window (previous low 14.6 on 12/07); down from 32.6 on 05/25 · 168 open (128 prior week; up 40) · 16 over 30 days (14 prior) · 2 over 90 (2 prior) · oldest 160 days"
         ],
         charts:[
           { title:"Fleet — average work order age, last 90 days", unit:"days", yMax:40,
-            points:[["9/16",11.4],["9/22",12.0],["9/28",11.6],
-                    ["10/6",11.0],["10/13",10.1],["10/19",10.8],["10/26",11.1],["11/2",11.6],["11/9",10.7],["11/16",11.0],["11/23",13.3],["11/30",15.0],["12/7",14.6],["12/14",12.9]] },
+            points:[["9/22",12.0],["9/28",11.6],
+                    ["10/6",11.0],["10/13",10.1],["10/19",10.8],["10/26",11.1],["11/2",11.6],["11/9",10.7],["11/16",11.0],["11/23",13.3],["11/30",15.0],["12/7",14.6],["12/14",12.9],["12/21",13.9]] },
           { title:"Facility — average work order age, last 90 days", unit:"days", yMax:40,
-            points:[["9/16",25.1],["9/22",21.7],
-                    ["9/28",23.2],["10/5",19.7],["10/13",25.5],["10/19",15.5],["10/26",17.7],["11/2",20.3],["11/9",23.4],["11/16",21.1],["11/23",17.5],["11/30",20.9],["12/7",14.6],["12/14",16.3]] }
+            points:[["9/22",21.7],
+                    ["9/28",23.2],["10/5",19.7],["10/13",25.5],["10/19",15.5],["10/26",17.7],["11/2",20.3],["11/9",23.4],["11/16",21.1],["11/23",17.5],["11/30",20.9],["12/7",14.6],["12/14",16.3],["12/21",13.7]] }
         ],
         links:[
-          { label:"Facilities WO Follow-Up Report", url:"https://julianchetlange-svg.github.io/Facilities-WO-Follow-Up-Report/", asOf:"data as of 12/14/2026" },
-          { label:"Fleet WO Follow-Up Report", url:"https://julianchetlange-svg.github.io/Fleet-WO-Follow-Up/", asOf:"data as of 12/14/2026" }
+          { label:"Facilities WO Follow-Up Report", url:"https://julianchetlange-svg.github.io/Facilities-WO-Follow-Up-Report/", asOf:"data as of 12/21/2026" },
+          { label:"Fleet WO Follow-Up Report", url:"https://julianchetlange-svg.github.io/Fleet-WO-Follow-Up/", asOf:"data as of 12/21/2026" }
         ] },
       { bucket:1, section:"Fleet Data Analytics", title:"Daily DVIR Analysis", status:"Live",
         notes:[
