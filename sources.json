@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-23T06:40:00-06:00",
+  "lastChecked": "2026-12-25T06:45:00-06:00",
   "sources": [
     {
       "repo": "julianchetlange-svg/PM-Compliance-Dashboard",
@@ -13,14 +13,14 @@
       "page": "https://julianchetlange-svg.github.io/Fleet-Registration-and-Inspection/",
       "item": "Fleet Compliance — PM, Registration & Inspection",
       "bucket": 1,
-      "lastCommit": "a9d697d45a3a2aafb6b097cffc1d0dd97c4b246a"
+      "lastCommit": "7c8f7488429eb29bc0bee7b794fb4a8dfcc1c2c4"
     },
     {
       "repo": "julianchetlange-svg/Facilities-WO-Follow-Up-Report",
       "page": "https://julianchetlange-svg.github.io/Facilities-WO-Follow-Up-Report/",
       "item": "Average Work Order Age — Facility & Fleet",
       "bucket": 1,
-      "lastCommit": "20942136dd0145e87fd73fecdf2f72fc436b4603"
+      "lastCommit": "a2a19a5e5828531ecd5f2db7c5035237b1b49886"
     },
     {
       "repo": "julianchetlange-svg/Fleet-WO-Follow-Up",
@@ -34,35 +34,35 @@
       "page": "https://julianchetlange-svg.github.io/Agent-Health-Dashboard/",
       "item": "Agent Health",
       "bucket": 1,
-      "lastCommit": "60ab8dd5ba339e370e5a0cb391e8c70267d93a2d"
+      "lastCommit": "a578d8567b636813a94dafd9f6d72dd2a745a836"
     },
     {
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
       "page": "https://julianchetlange-svg.github.io/Daily-DVIR-Analysis/",
       "item": "Daily DVIR Analysis",
       "bucket": 1,
-      "lastCommit": "5b26f1ff6d65bb910d01c707d398b6c55a26703f"
+      "lastCommit": "09e5b6e302189f118cc0393f0d21523d9dd541cf"
     },
     {
       "repo": "julianchetlange-svg/Fleet-Out-of-Service-Tracking",
       "page": "https://julianchetlange-svg.github.io/Fleet-Out-of-Service-Tracking/",
       "item": "Fleet Out of Service (over 3 days)",
       "bucket": 1,
-      "lastCommit": "187da2330ad0d2ab535281def87b630a6ac26432"
+      "lastCommit": "dcc7ced450af82787446746725e72dcf9a2be508"
     },
     {
       "repo": "julianchetlange-svg/Current-Fleet-Assets",
       "page": "https://julianchetlange-svg.github.io/Current-Fleet-Assets/",
       "item": "Current Fleet Assets",
       "bucket": 1,
-      "lastCommit": "3fe75572e873f7c8651d0a6f4998be036ade87d6"
+      "lastCommit": "3b10ba54a885f7845406f1578a324eb4f4ed618d"
     },
     {
       "repo": "julianchetlange-svg/Project-Summary-Progress",
       "page": "https://julianchetlange-svg.github.io/Project-Summary-Progress/",
       "item": "Project Summary & Progress — 2026 Program",
       "bucket": 1,
-      "lastCommit": "91053fb1af2bfd0c9b880ce28fb3183bd6200ae8"
+      "lastCommit": "48cfe82db2278aa64fe9477e39e67d13b55bee11"
     },
     {
       "repo": "julianchetlange-svg/Fleet-Utilization-TWRE",
@@ -111,7 +111,7 @@
       "page": "https://julianchetlange-svg.github.io/MTD-Fuel-Trends/",
       "item": "Fuel Forecast & Trends",
       "bucket": 2,
-      "lastCommit": "92ac6aeb8ee88df1e015fc010be4251f43cef73f"
+      "lastCommit": "5a6118af71c2c9fa63e34206f735c36e159c5afc"
     },
     {
       "repo": "julianchetlange-svg/Store-Pickup-Reallocation",

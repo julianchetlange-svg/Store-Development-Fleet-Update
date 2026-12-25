@@ -215,13 +215,13 @@ const REPORTS = [
     metrics:[
       { label:"2026 CAPEX spent thru Nov", value:"$14,887,431", sub:"76.7% of $19,401,378 budget · $4,513,947 remaining · Contingency $2,500,000 · facility CAPEX thru Nov + fleet $4,455,454 (your figure, unchanged)" },
       { label:"2026 Fleet spent YTD", value:"$4,455,454", sub:"Budget $3,299,000 · $1,070,000 additional scheduled" },
-      { label:"2026 projects complete", value:"133 / 159", sub:"10 active · 14 pre-construction · 20 behind pace (133 of 153) · as of 12/17" },
+      { label:"2026 projects complete", value:"134 / 159", sub:"9 active · 14 pre-construction · 22 behind pace (134 of 156) · as of 12/24" },
       { label:"Fleet assets purchased", value:"64", sub:"44 forklifts · 16 trucks · 2 pickups · 2 Lumber Buddy" }
     ],
 
     health:[
       { bucket:1, metric:"PM compliance (overdue)", current:"1.7%", detail:"24 of 1,452 assets as of 12/21 (31 / 2.13% on 12/14) · fourth straight weekly drop since 42 on 11/23 · first week under 2% since 11/16 · all have open WOs · 1 critical (>90 days): trailer 211002 at 735 Fleet, 113 days — not on the 12/14 list" },
-      { bucket:1, metric:"Registration & inspection", current:"3.4% · 2 overdue", detail:"25 of 736 assets due in 30 days or less as of 12/16 (down from 30 / 4.1% on 12/9 — mostly 12/31 inspection expirations; 23 inspections, 2 registrations, incl. the overdue) · 2 overdue: 1 registration (950010 at 950 Rio Truss, expired 8/31 — still open), 1 inspection (482027 at 075 El Paso, expired 11/30) · 756001 Brownwood inspection renewed (was 3 overdue on 12/9)" },
+      { bucket:1, metric:"Registration & inspection", current:"1.9% · 2 overdue", detail:"14 of 735 assets due in 30 days or less as of 12/23 (down from 25 / 3.4% on 12/16 — lowest since 9 / 1.2% on 11/25; 12 inspections, 2 registrations, incl. the overdue; 11 inspections expire 12/31) · 2 overdue, unchanged: 1 registration (950010 at 950 Rio Truss, expired 8/31 — still open), 1 inspection (482027 at 075 El Paso, expired 11/30 — still open)" },
       { bucket:1, metric:"Fleet — average work order age", current:"13.9 days", detail:"90-day change: ▲ 1.9 days (+16%) from 12.0 on 9/22 · up 1.0 from prior week 12.9 (ends two weekly drops) · 392 open (396 prior) · 58 over 30 days (54 prior) · as of 12/21, corrected the same day by the source from a resent Fexa report (rental and Capital Printing WOs excluded by the source since 11/23)" },
       { bucket:1, metric:"Facility — average work order age", current:"13.7 days", detail:"90-day change: ▼ 8.0 days (−37%) from 21.7 on 9/22 · down 2.6 from prior week 16.3 — lowest in the 90-day window · 168 open (128 prior) · 16 over 30 days (14 prior) · as of 12/21" },
       { bucket:3, metric:"Fleet expenses YTD (through November)", current:"$14.525M", detail:"Through November · down $1.72M vs 2025 YTD November ($16.242M) · maintenance categories all at or below 2025 · fuel +$1.87M (+24.8%), $5.42/gal vs $3.30 (+64.2%) · tires +10.9% · fleet CAPEX $4.547M vs $3.464M budget (131.3%) · prior report (through October) was $13.439M, down $1.49M" },
@@ -229,11 +229,11 @@ const REPORTS = [
       { bucket:2, metric:"Truck utilization (fleet average)", current:"27.0%", detail:"Target ≥40% · 0 of 94 stores on target, 8 watch · 10 non-pickup assets under 10% (removal candidates) · Saturdays Jun–Nov (new tab 12/18): 356 of 418 trucks (85%) ran at least one Saturday, 62 never · 23% of the fleet out on a typical Saturday · 93 of 94 stores run Saturdays · Jan–Nov (November final)" },
       { bucket:2, metric:"Forklift utilization (hours per day)", current:"Stores 3.322 · DCs 3.56", detail:"412 store + 51 DC units · 26 removed to date ($323,742/yr, incl. #381067 pending sale) · Round 2: $269,389/yr identified (20 recs; was 22 / $293,576) · DC: $85,671/yr recommended (8 removals at 3 DCs) · store hours and spend through 11/30 (updated 12/21); DC through 11/30 (refreshed 12/4) · 2027 Budget Opportunities now $405K of the $1.08M forklift plan (9 units; was $512K) · Flag: the store trend chart still shows 3.316 / 25 removed for November, and the 2027 plan includes Lufkin and leaves out Bryan, the reverse of Ron's decision — see the item" },
       { bucket:2, metric:"Fleet all-in cost per mile", current:"$2.84", detail:"Last 3 months $2.95 · delivery fleet $2.24 · forklift $17.08/hr · TMFL $54.90/hr · Jan–Nov total $34.89M · was $2.77 Jan–Oct — not like-for-like: 730/735/900/950 now excluded, late Sep/Oct invoices added, November maintenance likely understated (late invoices)" },
-      { bucket:1, metric:"Agent health", current:"12 of 12 healthy", detail:"0 late · 0 failed (was 11 of 12 on 12/21) · Report hub date updater recovered (ran Mon 12/21 2:38 PM and Tue 12/22 5:04 PM) · ~147 hrs labor saved (294 runs; was 143 / 286) · as of 12/23 6:08 AM" },
-      { bucket:2, metric:"2026 fuel (full-year estimate)", current:"$9.22M", detail:"vs $7.20M budget (+$2.02M; was $9.37M) · December now projected on the actual MTD rate ($4.45/gal) — $722K vs $664K budget (+$59K) · December MTD (Dec 1–13, partial month incl. Saturdays 12/5 and 12/12) $304,875 · 2027 forecast $8.77M (unchanged) · report of 12/14" },
-      { bucket:1, metric:"DVIR inspection completion", current:"Forklifts 84.8% · Vehicles 63.7% · Trailers 45.5%", detail:"Monday 12/21 inspections (weekday), updated 12/22 · up from Fri 12/18 84.4% / 55.3% / 39.6% (Tue 12/15 was 87.2% / 65.9% / 47.6%) · 54 defects on 43 assets → 17 new WOs (20 issues combined), 22 to review, 1 parts / store action, 10 already covered, 1 already resolved" },
-      { bucket:1, metric:"Fleet out of service (over 3 days)", current:"2 assets", detail:"Down from 4 — 382048 forklift at 082 Ardmore closed 12/22 (WO 801062, 13 days) · 753033 tractor at 047 Waco closed 12/23 (WO 806078, 10 days) · 601025 Tomball 22 days in the source (longest; on hold) · 382014 NW San Antonio 9 days in the source (was 27 before an apparent reset; PM WO was approved for 12/22, still open 12/23) · 2 locations · as of 12/23" },
-      { bucket:1, metric:"2026 projects complete", current:"133 of 159", detail:"20 behind expected 153 (13%; target within 10% — KPI Watch) · 4 new completions since 12/10 (was 129 of 157, 19 behind) · program now 159 projects (157 on 12/10) · 10 active · 14 pre-construction · as of 12/17" }
+      { bucket:1, metric:"Agent health", current:"12 of 12 healthy", detail:"0 late · 0 failed (unchanged from 12/23) · ~155 hrs labor saved (310 runs; was 147 / 294) · as of Fri 12/25 6:08 AM" },
+      { bucket:2, metric:"2026 fuel (full-year estimate)", current:"$9.21M", detail:"vs $7.20M budget (+$2.00M; was $9.22M) · December projected on the actual MTD rate ($4.34/gal; was $4.45) — $705K vs $664K budget (+$41K; was +$59K) · December MTD (Dec 1–20, partial month incl. Saturdays 12/5, 12/12 and 12/19) $475,094 · 2027 forecast $8.77M (unchanged) · report of 12/21" },
+      { bucket:1, metric:"DVIR inspection completion", current:"Forklifts 83.3% · Vehicles 53.2% · Trailers 42.8%", detail:"Wednesday 12/23 inspections (weekday, the day before Christmas Eve), updated 12/24 · down from Tue 12/22 89.3% / 62.2% / 56.7% and Mon 12/21 84.8% / 63.7% / 45.5% · 40 defects on 32 assets → 8 new WOs (8 issues), 19 to review, 0 parts / store action, 13 already covered, 0 already resolved" },
+      { bucket:1, metric:"Fleet out of service (over 3 days)", current:"2 assets", detail:"Unchanged from 12/23 · 601025 Tomball 24 days in the source (longest; on hold — latest WO note 12/18: still on hold by legal) · 382014 NW San Antonio 11 days in the source (PM WO was approved for 12/22, still open 12/25) · 2 locations · Christmas Day report of Fri 12/25" },
+      { bucket:1, metric:"2026 projects complete", current:"134 of 159", detail:"22 behind expected 156 (14%; target within 10% — KPI Watch) · 1 new completion since 12/17 (was 133 of 153, 20 behind) · 9 active · 14 pre-construction · as of 12/24" },
     ],
 
     asks:[
@@ -276,12 +276,12 @@ const REPORTS = [
           "PM: source history corrected 12/07 with fresh pipeline data — the earlier flat 26-overdue weeks were stale; corrected counts are 42 on 11/23 and 39 on 11/30",
           "PM: all 24 overdue assets have an open work order · 1 critical (>90 days): Millwork trailer 211002 at 735 Fleet, 113 days overdue (last PM 4/2, WO 810373) — new to the list this week, not on the 12/14 report · next longest 210004 open air trailer, 735 Fleet, 49 days · average 22 days (was 16) · 382014 (025 NW San Antonio, 23 days) is also on Fleet Out of Service — its PM is approved for 12/22",
           "Registration & Inspection — agent automated",
-          "Reg & Insp (12/16): 25 of 736 assets need attention (due in 30 days or less) — 3.4%, down from 30 (4.1%) on 12/9 and 43 (5.8%) on 12/2; most are 12/31 inspection expirations (23 inspections, 2 registrations) · 18 trucks, 7 trailers",
-          "Reg & Insp: 2 assets overdue (1 registration, 1 inspection) — down from 3 on 12/9; 756001 at 007 Brownwood was renewed, 482027 at 075 El Paso (inspection expired 11/30) still open · the overdue registration is 950010 at 950 Rio Truss, expired 8/31 and overdue on every report since 12/2 · 1 data gap (missing plate # and registration expiration)"
+          "Reg & Insp (12/23): 14 of 735 assets need attention (due in 30 days or less) — 1.9%, down from 25 (3.4%) on 12/16 and 30 (4.1%) on 12/9; lowest since 9 (1.2%) on 11/25 · most are 12/31 inspection expirations (12 inspections, 2 registrations) · 10 trucks, 4 trailers",
+          "Reg & Insp: 2 assets overdue (1 registration, 1 inspection) — unchanged from 12/16 · 950010 at 950 Rio Truss (registration expired 8/31, overdue on every report since 12/2) and 482027 at 075 El Paso (inspection expired 11/30) both still open · 1 data gap (missing plate # and registration expiration)"
         ],
         links:[
           { label:"PM Compliance Dashboard", url:"https://julianchetlange-svg.github.io/PM-Compliance-Dashboard/", asOf:"data as of 12/21/2026" },
-          { label:"Registration & Inspection Dashboard", url:"https://julianchetlange-svg.github.io/Fleet-Registration-and-Inspection/", asOf:"data as of 12/16/2026" }
+          { label:"Registration & Inspection Dashboard", url:"https://julianchetlange-svg.github.io/Fleet-Registration-and-Inspection/", asOf:"data as of 12/23/2026" }
         ] },
       { bucket:1, section:"Fleet Data Analytics", title:"Average Work Order Age — Facility & Fleet", status:"Live",
         notes:[
@@ -307,32 +307,32 @@ const REPORTS = [
       { bucket:1, section:"Fleet Data Analytics", title:"Daily DVIR Analysis", status:"Live",
         notes:[
           "Daily review of driver-reported defects, checked against existing Fexa work orders",
-          "Latest (12/22 update, Monday 12/21 inspections — weekday): 54 issues across 43 assets → 43 action items · 17 work orders ready to create (20 issues combined) · 22 need review · 1 parts / store action · 10 already covered · 1 already resolved",
-          "Inspection completion Monday 12/21: forklifts 84.8% (603 of 711) · vehicles 63.7% (318 of 499) · trailers 45.5% (85 of 187) — up from 84.4% / 55.3% / 39.6% on Fri 12/18 (Tue 12/15 was 87.2% / 65.9% / 47.6%)",
-          "Prior report (12/21 update, Saturday 12/19 inspections — partial day, not comparable to weekdays): 31 issues across 24 assets → 10 work orders to create · 15 need review · completion 67.9% / 28.3% / 21.9%",
-          "To confirm: 24' TA flatbed 757014 was on the 12/14 DVIR (front wheel hub replacement requested after an accident; low coolant) but dropped off the daily Fexa asset report on 12/15 (was at 063 Gainesville); it has not appeared on a DVIR since (still absent from the 12/21 DVIR)",
+          "Latest (12/24 update, Wednesday 12/23 inspections — weekday): 40 issues across 32 assets → 27 action items · 8 work orders ready to create (8 issues) · 19 need review · 0 parts / store action · 13 already covered · 0 already resolved",
+          "Inspection completion Wednesday 12/23: forklifts 83.3% (592 of 711) · vehicles 53.2% (265 of 498) · trailers 42.8% (80 of 187) — down from 89.3% / 62.2% / 56.7% on Tue 12/22 and 84.8% / 63.7% / 45.5% on Mon 12/21",
+          "Prior report (12/23 update, Tuesday 12/22 inspections): 54 issues across 45 assets → 32 action items · 15 work orders to create (16 issues) · 16 need review · 19 already covered · 3 already resolved",
+          "To confirm: 24' TA flatbed 757014 was on the 12/14 DVIR (front wheel hub replacement requested after an accident; low coolant) but dropped off the daily Fexa asset report on 12/15 (was at 063 Gainesville); it has not appeared on a DVIR since (still absent from the 12/23 DVIR)",
           "Builds a Fexa upload file for new work orders and region emails listing assets missing inspections"
         ],
-        links:[{ label:"Daily DVIR Analysis", url:"https://julianchetlange-svg.github.io/Daily-DVIR-Analysis/", asOf:"Monday 12/21 inspections, updated 12/22/2026" }] },
+        links:[{ label:"Daily DVIR Analysis", url:"https://julianchetlange-svg.github.io/Daily-DVIR-Analysis/", asOf:"Wednesday 12/23 inspections, updated 12/24/2026" }] },
       { bucket:1, section:"Fleet Data Analytics", title:"Fleet Out of Service (over 3 days)", status:"Live",
         notes:[
           "Daily tracking of known fleet downtime over 3 days, from the Fexa Out Of Service report (weekdays)",
-          "As of Wed 12/23: 2 assets down at 2 locations (was 4 on 12/21) · longest 22 days in the source",
-          "601025 Pickup — 057 Tomball — 22 days in the source — WO 747965, on hold pending alignment — JRS Road Service (showed 29 days on 11/30 before an apparent Fexa age reset; the 12/14 Fleet WO report shows this WO at 74 days old)",
-          "382014 6K Yard Forklift — 025 NW San Antonio — 9 days in the source — WO 783869 open — Toyota Lift of San Antonio (showed 27 days on 12/11 before an apparent Fexa age reset) · the work order is a PM service, approved for 12/22",
+          "As of Fri 12/25 (Christmas Day report): 2 assets down at 2 locations (unchanged from 12/23) · longest 24 days in the source",
+          "601025 Pickup — 057 Tomball — 24 days in the source — WO 747965, on hold pending alignment; latest WO note (12/18) says it is still on hold by legal — JRS Road Service (showed 29 days on 11/30 before an apparent Fexa age reset; the 12/14 Fleet WO report shows this WO at 74 days old)",
+          "382014 6K Yard Forklift — 025 NW San Antonio — 11 days in the source — WO 783869 open — Toyota Lift of San Antonio (showed 27 days on 12/11 before an apparent Fexa age reset) · the work order is a PM service, approved for 12/22 — still open on the 12/25 report",
           "Closed 12/23: 753033 Tractor TA — 047 Waco (WO 806078, Holt Truck Centers) after 10 days · Closed 12/22: 382048 6K Yard Forklift — 082 Ardmore (WO 801062, Medley Material Handling) after 13 days · Closed 12/19: 755010 24' TA Flatbed — 060 Brenham (WO 774398, JRS Road Service) · Closed 12/16: 754033 Tractor TA — 359 Burnet Reload (WO 788755, deer damage) after 25 days · Closed 12/5: 754005 24' TA Flatbed — 098 Cleveland (WO 763212) · Closed 11/19: 755019 24' TA Flatbed — 113 Montgomery (WO 751529)"
         ],
-        links:[{ label:"Fleet Out of Service Tracking", url:"https://julianchetlange-svg.github.io/Fleet-Out-of-Service-Tracking/", asOf:"report of 12/23/2026" }] },
+        links:[{ label:"Fleet Out of Service Tracking", url:"https://julianchetlange-svg.github.io/Fleet-Out-of-Service-Tracking/", asOf:"report of 12/25/2026" }] },
       { bucket:1, section:"Fleet Update", title:"Current Fleet Assets", status:"Live",
         notes:[
           "Daily Fexa fleet asset report — agent-built each morning",
-          "As of 12/23: 1,452 assets at 102 locations (count unchanged; no changes 12/19–12/22, 4 transfers 12/23) · average age 62 months (oldest 335)",
-          "Stores 1,199 (94 locations; was 1,200) · Distribution & Millwork 228 · Headquarters 25 (was 24)",
+          "As of 12/25: 1,452 assets at 102 locations (count unchanged; 4 transfers 12/23, 2 transfers 12/24, no changes 12/25) · average age 62 months (oldest 335)",
+          "Stores 1,199 (94 locations) · Distribution & Millwork 228 · Headquarters 25",
           "By class: forklifts 483 · trucks 395 · trailers 231 (oldest class, avg 103 months) · TMFLs 219 · LD vehicles 111 · ancillary 13",
-          "Changes in the source's rolling 31-day window (11/23–12/23): 3 added · 9 removed · 13 transferred",
-          "Latest: 12/23 transfers — TMFL 241003 and 24' TA flatbed 753038 043 Huntsville → 038 Rosenberg, 20' slide flatbed 693011 049 Tyler → 353 Dayton Distribution, 12' slide flatbed 698005 353 Dayton Distribution → 735 Fleet · 12/18 transfers — TMFL 243007, flatbed trailer 486004 and tractor 754048 050 SC San Antonio → 043 Huntsville · 12/17 pickup 596001 dropped off the report (was at 735 Fleet) · 12/16 transfers — open air trailer 212012 006 Bastrop → 074 Bee Cave, open air trailer 212020 and 12' slide flatbed 697036 117 Liberty Hill → 006 Bastrop · 12/15 TMFL 245022 and 24' TA flatbed 757014 dropped off the report (both at 063 Gainesville) · 12/12 TMFL 242012 and 24' TA flatbed 758011 back on the report at 355CD Pharr Central Delivery (both had dropped off 11/24 — see the 355CD item's open question) · 12/10 pickup 602002 added at 763 Region 3 · 12/10 TMFL 245007 and 24' TA flatbed 754022 dropped off the report (both at 069 Austin 290 West) · 12/9 24' TA flatbed 751007 transferred 767 Region 7 pool → 044 Kerrville · 12/5 open air trailer 211026 transferred 018 Abilene → 063 Gainesville · 12/4 8K forklift 381085 (115 Midlothian) and 16' conveyor 750053 (085 Roswell) dropped off the report · 11/24 TMFL 242012 and 24' TA flatbed 758011 dropped off (both at 355CD Pharr Central Delivery)"
+          "Changes in the source's rolling 31-day window (11/25–12/25): 3 added · 7 removed · 15 transferred",
+          "Latest: 12/24 transfers — 6K yard forklifts 382058 355CD Pharr Central Delivery → 108 Rio Grande City and 383052 355CD Pharr Central Delivery → 093 Weslaco · 12/23 transfers — TMFL 241003 and 24' TA flatbed 753038 043 Huntsville → 038 Rosenberg, 20' slide flatbed 693011 049 Tyler → 353 Dayton Distribution, 12' slide flatbed 698005 353 Dayton Distribution → 735 Fleet · 12/18 transfers — TMFL 243007, flatbed trailer 486004 and tractor 754048 050 SC San Antonio → 043 Huntsville · 12/17 pickup 596001 dropped off the report (was at 735 Fleet) · 12/16 transfers — open air trailer 212012 006 Bastrop → 074 Bee Cave, open air trailer 212020 and 12' slide flatbed 697036 117 Liberty Hill → 006 Bastrop · 12/15 TMFL 245022 and 24' TA flatbed 757014 dropped off the report (both at 063 Gainesville) · 12/12 TMFL 242012 and 24' TA flatbed 758011 back on the report at 355CD Pharr Central Delivery (both had dropped off 11/24 — see the 355CD item's open question) · 12/10 pickup 602002 added at 763 Region 3 · 12/10 TMFL 245007 and 24' TA flatbed 754022 dropped off the report (both at 069 Austin 290 West) · 12/9 24' TA flatbed 751007 transferred 767 Region 7 pool → 044 Kerrville · 12/5 open air trailer 211026 transferred 018 Abilene → 063 Gainesville · 12/4 8K forklift 381085 (115 Midlothian) and 16' conveyor 750053 (085 Roswell) dropped off the report · 11/24 TMFL 242012 and 24' TA flatbed 758011 dropped off (both at 355CD Pharr Central Delivery)"
         ],
-        links:[{ label:"Current Fleet Assets", url:"https://julianchetlange-svg.github.io/Current-Fleet-Assets/", asOf:"report of 12/23/2026" }] },
+        links:[{ label:"Current Fleet Assets", url:"https://julianchetlange-svg.github.io/Current-Fleet-Assets/", asOf:"report of 12/25/2026" }] },
       { bucket:3, section:"Fleet Update", title:"Fleet Spend — YTD November 2026 (YOY)", status:"Live",
         notes:[
           "Note: this report is only through November (updated 12/21)",
@@ -368,19 +368,19 @@ const REPORTS = [
         ] },
       { bucket:1, section:"Construction/Facility", title:"Project Summary & Progress — 2026 Program", status:"In Progress",
         notes:[
-          "As of 12/17: 159 projects in the 2026 program (157 on 12/10) — 133 complete (130 closed, 3 post-construction), 10 active, 14 pre-construction, 2 budget plan · 4 new completions since 12/10 (first since 11/26)",
-          "Completion pacing: 133 of 153 expected — 20 behind (13%; was 19 behind / 13% on 12/10); outside the within-10% KPI target → status Watch (resourcing review triggers at >15% behind for 2 straight quarters)",
-          "Program budget $36.9M · cost to date $18.4M (incl. 2025 carryover; was $18.2M on 12/10) · $18.5M remaining",
+          "As of 12/24: 159 projects in the 2026 program (unchanged) — 134 complete (131 closed, 3 post-construction), 9 active, 14 pre-construction, 2 budget plan · 1 new completion since 12/17 (069 Austin 290 West signage, closed)",
+          "Completion pacing: 134 of 156 expected — 22 behind (14%; was 20 behind / 13% on 12/17); outside the within-10% KPI target → status Watch (resourcing review triggers at >15% behind for 2 straight quarters)",
+          "Program budget $36.9M · cost to date $18.4M (incl. 2025 carryover; unchanged from 12/17) · $18.5M remaining",
           "Closed-project budget variance: −3.7% (−$549K vs $14.8M budgeted) — on track (target ±10%)",
           "Contingency: $2.4M remaining — $3.54M drawn, $4.79M returned",
-          "Largest active: 122 Canyon Lake new store — $11.0M budget, $5.0M cost to date (unchanged from 12/10), projected complete Feb 9, 2027",
-          "8 budget requests pending ($112K requested + 5 TBD; was 9 / $217K) — 071 Nacogdoches at 129 days triggers the >90-day committee-vote rule",
-          "Workload KPI triggered: L. Weiss carrying 12 active/pipeline projects (2.9x team average of 4.1; was 17 / 3.5x on 12/10)",
+          "Largest active: 122 Canyon Lake new store — $11.0M budget, $5.0M cost to date (unchanged from 12/17), projected complete Feb 9, 2027",
+          "9 budget requests pending ($115K requested + 5 TBD; was 8 / $112K) — new 12/24: 096 El Campo store slab repair ($3K) · 071 Nacogdoches at 136 days triggers the >90-day committee-vote rule",
+          "Workload KPI triggered: L. Weiss carrying 12 active/pipeline projects (2.6x team average of 4.7; was 2.9x of 4.1 on 12/17)",
           "Doors: all doors done except for Harlingen",
           "508 — The Retreat (San Marcos): main section of hiking trail complete, area near pond still outstanding (trail started 11/23) · Sun Grow landscaping started at The Retreat (annual contract $2,400 less with semi-annual mulch service added; also handles the solar pump maintenance) and will start at HQ 1/2/2027 · lift station work still up in the air",
           "Rio Truss: minimal drama this week"
         ],
-        links:[{ label:"Project Summary & Progress", url:"https://julianchetlange-svg.github.io/Project-Summary-Progress/", asOf:"data as of 12/17/2026" }] },
+        links:[{ label:"Project Summary & Progress", url:"https://julianchetlange-svg.github.io/Project-Summary-Progress/", asOf:"data as of 12/24/2026" }] },
       /* ---------- Bucket 2: Proactive Partner ---------- */
       { bucket:1, section:"Agents", title:"Current Agents (13)", status:"Live",
         notes:[
@@ -401,11 +401,11 @@ const REPORTS = [
       { bucket:1, section:"Agents", title:"Agent Health", status:"Live",
         notes:[
           "Monitors 12 agents — checked at 6 AM, 10:30 AM and 12 PM Central · added 11/25: Store Development & Fleet Update (this page)",
-          "As of Wed 12/23 6:08 AM CT: 12 of 12 healthy · 0 late · 0 failed (was 11 of 12 at the 12/21 12:08 PM check)",
+          "As of Fri 12/25 6:08 AM CT: 12 of 12 healthy · 0 late · 0 failed (unchanged from the 12/23 6:08 AM check)",
           "Cleared: Report hub date updater (late on 12/21 after its Sat 12/19 5:03 PM run) ran Mon 12/21 2:38 PM and Tue 12/22 5:04 PM",
-          "Estimated labor saved: 147 hours (294 runs × 30 minutes; was 143 hours / 286 runs on 12/21)"
+          "Estimated labor saved: 155 hours (310 runs × 30 minutes; was 147 hours / 294 runs on 12/23)"
         ],
-        links:[{ label:"Agent Health Dashboard", url:"https://julianchetlange-svg.github.io/Agent-Health-Dashboard/", asOf:"status as of 12/23/2026 6:08 AM CT" }] },
+        links:[{ label:"Agent Health Dashboard", url:"https://julianchetlange-svg.github.io/Agent-Health-Dashboard/", asOf:"status as of 12/25/2026 6:08 AM CT" }] },
       { bucket:1, section:"Agents", title:"Upcoming Agents", status:"Upcoming",
         notes:["Forklift Utilization — Claude — can possibly move to weekly",
                "Fleet Lifecycle & Budgeting — Claude — Monthly",
@@ -442,7 +442,7 @@ const REPORTS = [
           "Miles moved off the 12 high-mileage trucks: 315,235 → 51,656 for 2027 (263,580/yr) · 24 trucks move, 1,850 straight-line miles (~4,440 road miles of transfer driving, avg 154 per pair)",
           "Receiving locations: 2 at Millworks, Cleburne, Gainesville, Stephenville, Terrell, Abilene, Taylor, San Marcos, Region 1 (Palestine), Region 6 (Odessa), Pharr Central Delivery · 085 Roswell keeps its pickup · 599002 (Region 4) stays with Fleet",
           "To confirm: one swap sends 601026 (041 Laredo) to Pharr Central Delivery and gives up spare 599029 from there, but 355CD Pharr Central Delivery is disbanded January 1, 2027 and carries nothing in 2027 (355CD / Region 5 item and 2027 Fleet Forecast)",
-          "To confirm: swap 601025 (057 Tomball → 063 Gainesville) is currently out of service — 22 days as of 12/23, WO 747965 on hold (Fleet Out of Service)"
+          "To confirm: swap 601025 (057 Tomball → 063 Gainesville) is currently out of service — 24 days as of 12/25, WO 747965 on hold (Fleet Out of Service)"
         ],
         links:[{ label:"Store Pickup Swap Plan", url:"https://julianchetlange-svg.github.io/Store-Pickup-Reallocation/", asOf:"swap plan built 12/18/2026" }] },
 
@@ -585,15 +585,15 @@ const REPORTS = [
       { bucket:2, section:"Fleet Data Analytics", title:"Fuel Forecast & Trends", status:"Live",
         notes:[
           "Added hedging tool · worked with IS on API",
-          "2026 full-year estimate $9.22M vs $7.20M original budget — +$2.02M over (Jan–Nov actuals; December now projected on the actual MTD rate of $4.45/gal per your request, replacing the $5.38/gal market view; was $9.37M)",
+          "2026 full-year estimate $9.21M ($9,205,119) vs $7.20M original budget — +$2.00M over (Jan–Nov actuals; December projected on the actual MTD rate, now $4.34/gal; was $9.22M)",
           "Monthly rate rose from $3.42/gal in January to $5.54 in September; October actual $5.50/gal ($922K vs $640K budget) · November actual $5.07/gal",
-          "December MTD (Dec 1–13, 11 days of activity, partial month incl. Saturdays 12/5 and 12/12): $304,875 spend · 68,574 gallons · blended $4.45/gal (daily $4.13–4.60, trending down) · 27.5% dispensed on-site",
-          "December projection: $722,407 vs $663,895 budget (+$58,512) at the MTD rate and run-rate volume",
+          "December MTD (Dec 1–20, 17 days of activity, partial month incl. Saturdays 12/5, 12/12 and 12/19): $475,094 spend · 109,443 gallons · blended $4.34/gal (daily $4.06–4.60, trending down) · 27.2% dispensed on-site",
+          "December projection: $705,362 vs $663,895 budget (+$41,467; was $722,407 / +$58,512) at the MTD rate and run-rate volume",
           "November closed at $747,280 vs $654K budget (+$93K; had been projected at $841K / +$187K)",
-          "2027 forecast $8.77M (unchanged) — 4.9% below the 2026 estimate (was 6.5% below) but 21.7% above the 2026 original budget · average $4.35/gal (H1 $4.73, H2 $3.96)",
+          "2027 forecast $8.77M (unchanged) — 4.7% below the 2026 estimate (was 4.9% below) but 21.7% above the 2026 original budget · average $4.35/gal (H1 $4.73, H2 $3.96)",
           "Hedge view: 2.18M gallons exposed Dec 2026–Dec 2027 (November now closed to actual) · every $0.10/gal move = ±$218K unhedged"
         ],
-        links:[{ label:"Fuel Forecast & Trends", url:"https://julianchetlange-svg.github.io/MTD-Fuel-Trends/", asOf:"Dec 1–13 MTD, report of 12/14/2026 (posted 12/17)" }] },
+        links:[{ label:"Fuel Forecast & Trends", url:"https://julianchetlange-svg.github.io/MTD-Fuel-Trends/", asOf:"Dec 1–20 MTD, report of 12/21/2026 (posted 12/24)" }] },
       { bucket:2, section:"Fleet Data Analytics", title:"Fleet Cost per Mile / Hour (Actual)", status:"Live",
         notes:[
           "Built and live on landing page · November update 12/16: data through 11/30 · actual book depreciation Jan–Sep plus October from the Oct-close asset listing; November at each unit's regular monthly amount until the November listing",
